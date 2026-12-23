@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sajan Maharjan | Curriculum Vitae</title>
 <meta name="description" content="Full-stack developer &amp; UI/UX designer — living CV">
-<link rel="icon" type="image/png" href="https://www.maharjan-sajan.com.np/assets/Logo-BYhS3LFM.png">
+<link rel="icon" type="image/png" href="https://maharjan-sajan.com.np/Logo.png">
 <style>
   @font-face {
     font-family: 'Bricolage Grotesque';
@@ -51,8 +51,8 @@
     --ink-soft: #6b6152;
     --ink-faint: #9c9284;
     --line: #ded2bc;
-    --accent: #8f5e14;
-    --accent-tint: #f1e4c9;
+    --accent: #a8171d;
+    --accent-tint: #f4ddd5;
 
     --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
     --font-body: 'Work Sans', -apple-system, 'Segoe UI', sans-serif;
@@ -194,6 +194,12 @@
   .job li::marker { color: var(--ink-faint); }
 
   /* ---- Sidebar: skills / education / languages ---- */
+  .work-list { margin: 0; padding-left: 1.05rem; display: flex; flex-direction: column; gap: 0.24rem; }
+  .work-list li, .work-note { font-size: 0.81rem; line-height: 1.42; }
+  .work-list li::marker { color: var(--ink-faint); }
+  .work-list a, .work-note a { color: var(--accent); }
+  .work-note { margin: 0; }
+
   .skill-group { margin-bottom: 0.8rem; }
   .skill-group:last-child { margin-bottom: 0; }
   .skill-group h3 {
@@ -242,9 +248,10 @@
 
   @page { size: A4; margin: 0; }
   @media print {
-    :root { --bg: #fff; --canvas: #fff; --surface-2: #f5f5f5; --ink: #111; --ink-soft: #333; --ink-faint: #666; --line: #ccc; --accent: #8f5e14; }
+    :root { --bg: #fff; --canvas: #fff; --surface-2: #f5f5f5; --ink: #111; --ink-soft: #333; --ink-faint: #666; --line: #ccc; --accent: #a8171d; }
     body { font-size: 10pt; background: #fff; }
-    .wrap { width: 210mm; min-height: 297mm; margin: 0; padding: 15mm; box-shadow: none; border-radius: 0; }
+    .wrap { zoom: 0.9; }
+    .wrap { width: 100%; min-height: 0; margin: 0; padding: 14mm 15mm 10mm; box-shadow: none; border-radius: 0; }
   }
 </style>
 </head>
@@ -307,6 +314,21 @@
             <li>Delivered branding, video editing, and motion graphics projects with a strong focus on consistency and visual appeal.</li>
           </ul>
         </article>
+      </div>
+      <div class="block">
+        <div class="section-head"><h2>Selected Projects</h2></div>
+        <ul class="work-list">
+          <li><b>BookGar</b>, futsal court booking (BCA 8th semester). Next.js, Express, PostgreSQL. <a href="https://bookgar.vercel.app/" target="_blank" rel="noopener">bookgar.vercel.app</a></li>
+          <li><b>ResumeBuilder</b>, ATS resume builder (BCA 6th semester). React, Vite, Express. <a href="https://canvaresume.vercel.app/" target="_blank" rel="noopener">canvaresume.vercel.app</a></li>
+          <li><b>Hotel Daaas Kathmandu</b>, hotel website. Next.js, PHP CMS. <a href="https://www.hoteldaaaskathmandu.com/" target="_blank" rel="noopener">hoteldaaaskathmandu.com</a></li>
+          <li><b>Bloom Hospitality</b>, CMS-driven company site. Next.js. <a href="https://www.bloomhospitality.com.np/" target="_blank" rel="noopener">bloomhospitality.com.np</a></li>
+          <li><b>Nepal Travels</b>, UI design only, in Figma. <a href="https://www.nepaltravelsonline.com/" target="_blank" rel="noopener">nepaltravelsonline.com</a></li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="section-head"><h2>Graphic Design</h2></div>
+        <p class="work-note">Social campaigns, logos, brand sheets, menus and photo retouching for hotels, resorts and local brands. <a href="https://maharjan-sajan.com.np/design/" target="_blank" rel="noopener">maharjan-sajan.com.np/design</a></p>
       </div>
     </main>
 
@@ -395,7 +417,7 @@
   </div>
 
   <footer class="meta">
-    <span>Updated August 2026</span>
+    <span>Updated December 2026</span>
     <span>Lalitpur, Nepal</span>
   </footer>
 </div>
